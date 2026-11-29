@@ -38,7 +38,31 @@ class Vehicle(ABC):
         pass
     
 # ===== Jeepney class (Developer A) =====
-    
+class Jeepney(Vehicle):
+    ''' Subclass Jeepney created from parent abstract class Vehicle.'''
+
+    def __init__(self, plate_number, capacity, route):
+        super().__init__(plate_number, capacity)
+        self.__route = route
+
+    def get_route(self):
+        return self.__route
+
+    def set_route(self, route):
+        self.__route = route
+
+    def compute_fare(self, distance_km):
+        base_fare = 13.00
+
+        if distance_km <= 4:
+            return base_fare
+        else:
+            extra = distance_km - 4
+            return base_fare + (extra * 1.80)
+
+    def describe(self):
+        return (f"Jeepney {self.get_plate_number()} | Route: {self.get_route()} | Capacity: {self.get_capacity()}")
+        
 # ===== Tricycle class (Developer B) =====
     
 # ===== Test code (Part 6 only) =====
