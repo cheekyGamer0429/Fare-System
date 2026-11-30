@@ -61,7 +61,7 @@ class Jeepney(Vehicle):
             return base_fare + (extra * 1.80)
 
     def describe(self):
-        return (f"Jeepney {self.get_plate_number()} | Route: {self.get_route()} | Capacity: {self.get_capacity()}")
+        return (f"Jeepney {self.get_plate_number()} | Route: {self.get_route()} | Seats: {self.get_capacity()}")
         
 # ===== Tricycle class (Developer B) =====
     
