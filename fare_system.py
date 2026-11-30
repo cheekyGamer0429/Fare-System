@@ -41,7 +41,7 @@ class Vehicle(ABC):
 class Jeepney(Vehicle):
     ''' Subclass Jeepney created from parent abstract class Vehicle.'''
 
-    def __init__(self, plate_number, capacity, route):
+    def __init__(self, plate_number, capacity, route: str):
         super().__init__(plate_number, capacity)
         self.__route = route
 
