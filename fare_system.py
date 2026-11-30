@@ -41,12 +41,12 @@ class Vehicle(ABC):
     
 # ===== Tricycle class (Developer B) =====
 class Tricycle(Vehicle):
+  ''' Child class Tricycle made from parent abstract class Vehicle'''
+    
     def __init__(self, plate_number, capacity, barangay):
         super().__init__(plate_number, capacity)
         self.__barangay = barangay
         
-# Above is the new child class named Tricycle
-    
     def get_barangay(self):
         return self.__barangay
 
